@@ -1,5 +1,5 @@
-## Adroid - <small>Part of the [O'Club (Omni-directional Skill Club)](https://www.radevs.net/chradev/O-Club/) open STEAM & Edge AI ecosystem.</small>
-
+## Adroid
+<sub>Part of the [O'Club (Omni-directional Skill Club)](https://www.radevs.net/chradev/O-Club/) open STEAM & Edge AI ecosystem.</sub>
 
 <a href="https://chradev.github.io/Adroid/" target="_blank">Adroid</a> is proposed as an open S.T.E.A.M. platform and a process for building educational aids like robots following the Open Source movement in all its aspects, including but not limited to the ideas, algorithms, internal and external design, mechanical, electronic, and software staff. It is intended to include latest science, technology, and art achievements with a special respect to ***"Do it by mind, heart, and hands; learn by doing and teach by learning!"*** principles or simply ***"Learn by Doing!"***, appropriate for any person's age, interests, and profession.
 
